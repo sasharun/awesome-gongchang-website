@@ -1,31 +1,20 @@
 # 工厂官网与制造业出海建站资源大全 | Awesome Manufacturer & Factory Website
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-gongchang-website?style=social)](https://github.com/sasharun/awesome-gongchang-website) ![Last update](https://img.shields.io/badge/last%20update-2026--07-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-gongchang-website?style=social)](https://github.com/sasharun/awesome-gongchang-website) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 一份面向**制造业工厂老板**的精选清单，聚焦**工厂网站建设、工厂官网、制造业出海、B2B网站建设、制造业网站**。从工厂官网的信任要素与询盘转化，到 B2B 建站方案与模板、多语言本地化、产品目录与询盘系统、展会数字化与领英（LinkedIn）获客、真实案例与避坑、靠谱服务商，这里把工厂站（外贸站/独立站）从 0 到 1 需要的工具、平台、教程、社区与服务商一次性整理齐全，**长期更新**。无论你要做工厂英文官网、外贸独立站还是询盘转化型 B2B 网站，都能在这里找到现成可用的资源。
 
 ---
 
-## 📮 关于 & 建站服务
+## 📮 关于本清单
 
-我是 **Gavin**，**模酷科技(ModalCube)** 主理人，专注 **外贸独立站 / 询盘站 / 工厂官网** 建设，主力技术栈 **Next.js / WordPress**。给制造业工厂做过不少英文官网与产品目录站，清楚工厂主最关心的是**询盘**而不是花哨——所以我更看重信任要素（工厂实拍、认证、案例）、产品参数结构化、表单与多语言，以及能不能被 Google 搜到。
-
-**我提供的服务：**
-
-- 外贸独立站 / 询盘型 B2B 网站建设（Next.js / WordPress）
-- 工厂官网：产品目录、规格参数、工厂实拍与认证资质展示
-- 多语言与本地化（hreflang、英/多语言版本、海外服务器 / Vercel 部署）
-- Google SEO 基础搭建与询盘转化优化（表单、在线客服、落地页）
-- 老站改版、速度优化（Core Web Vitals）、域名与企业邮箱配置
-
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集/案例：https://modalcube.com
+作者 Gavin（模酷科技），做外贸独立站 / 询盘站 / 工厂官网，主力 Next.js / WordPress。这份清单只讲一件事：工厂站怎么做到**被搜到 → 看得懂 → 信得过 → 发得出询盘**。想找人帮忙的话，文末有服务说明和公开价格。
 
 开源配套：
 - [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter) — Next.js 外贸/工厂询盘站模板
 - [dulizhan-inquiry-checklist](https://github.com/sasharun/dulizhan-inquiry-checklist) — 有流量没询盘自查清单
 
-
-下面是我整理的精选资源，长期更新，欢迎 PR。
+下面是整理的精选资源，长期更新，欢迎 PR。
 
 ---
 
@@ -78,7 +67,7 @@
 - [Shopify](https://www.shopify.com/) — 上线最快的托管电商平台，Markets 原生支持多语言多货币，B2B 功能（分级定价、批发目录）成熟，适合想快速起步的中小工厂。
 - [BigCommerce](https://www.bigcommerce.com/) — 面向中大型 B2B 的托管平台，原生支持客户分层、合同定价、ERP 集成，适合产品规格复杂、SKU 多的制造企业。
 - [OroCommerce](https://oroinc.com/b2b-ecommerce/) — 专为 B2B 打造的开源/企业级平台，内置 CPQ/RFQ、买家门户、ERP 对接，适合经销商/大客户体系复杂的工厂。
-- 🌟 [Gavin的工厂站案例](https://modalcube.com) — 我用 Next.js / WordPress 给工厂做的英文官网与产品目录站，主打询盘转化，选型不确定可以直接找我聊。
+- 🌟 [模酷科技外贸建站服务](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-website) — 作者自己的服务页：Next.js 英文询盘站，源码交付，选型不确定可以先看这页的做法。
 
 ## 🎨 工厂官网模板与设计灵感
 
@@ -156,7 +145,6 @@
 - [LinkedIn](https://www.linkedin.com/) — 全球最大职业社交网络，制造业买家/采购决策者聚集地，主页优化 + 内容 + 互动是 B2B 出海主动触达买家的核心渠道。
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) — 领英官方销售工具，按职位/行业/地区精准筛选采购经理并发 InMail，适合工厂定向开发海外客户。
 - [vFairs](https://www.vfairs.com/) — 虚拟展会/线上活动平台，支持 3D 展位、实时聊天、线索追踪，成本远低于实体展，适合工厂做线上产品发布与获客。
-- [6Connex](https://www.6connex.com/) — 企业级虚拟活动平台，支持大型线上展会与混合活动，适合行业协会或大厂组织线上展。
 - 🌟 [出海建站与品牌出海清单](https://github.com/sasharun/awesome-chuhai-jianzhan) — 姊妹仓库，系统收集品牌出海与渠道获客资源，工厂做品牌出海可作延伸阅读。
 
 ## 🏭 B2B 平台与采购入口
@@ -168,7 +156,7 @@
 - [Global Sources](https://www.globalsources.com/) — 聚焦亚洲出口商的 B2B 平台，电子/硬件类目强，配合线下电子展效果好。
 - [ThomasNet](https://www.thomasnet.com/) — 北美工业采购平台，工程师/采购在这里找供应商，适合主攻美国市场的工业品工厂（可免费认领企业资料）。
 - [Europages](https://www.europages.com/) — 欧洲 B2B 黄页平台，覆盖欧盟多国买家，主攻欧洲市场的工厂可注册公司资料获取曝光。
-- [FactoryBase](https://factorybase.ai) — 中国工厂核验档案库，一家工厂一页，聚合工商、认证、产品与出口信息，工厂可免费认领，档案页对 Google 与 ChatGPT / Claude 等 AI 搜索可见，适合作为独立站之外被海外买家发现的入口。
+- [FactoryBase](https://factorybase.ai) — 中国工厂核验档案库（模酷科技自己做的项目）：一家工厂一页，档案由公开信息整理，买家可免费查；工厂想拿"已核验"要付费审核，评分不能买。
 
 ## 📚 学习社区与外贸内容
 
@@ -198,7 +186,7 @@
 
 ### 工厂做一个外贸独立站大概多少钱？
 
-模板套站 + 基础内容，几千元就能上线；定制设计 + 多语言 + 询盘系统 + SEO 基础，通常在几千到几万元区间，取决于产品数量、语言数与定制程度。此外要算上**持续成本**：域名、海外服务器 / Vercel、企业邮箱、必要的插件订阅（多语言/表单/客服）。便宜的套站能跑，但工厂官网的信任要素与询盘转化往往值得多投入一点。
+模板套站 + 基础内容，几千元就能上线；定制设计 + 多语言 + 询盘系统 + SEO 基础，通常在几千到几万元区间，取决于产品数量、语言数与定制程度。作为参照：模酷公开的标准外贸站价格是 15,000 元含税（见文末）。此外要算上**持续成本**：域名、海外服务器 / Vercel、企业邮箱、必要的插件订阅（多语言/表单/客服）。便宜的套站能跑，但工厂官网的信任要素与询盘转化往往值得多投入一点。
 
 ### 工厂官网必须做英文/多语言吗？
 
@@ -279,11 +267,19 @@ SKU 和规格特别多时，建议用 **PIM（产品信息管理，如 Akeneo）
 
 ---
 
-### 需要定制外贸站 / 询盘站 / 工厂站？
+## 🙋 需要人帮你做？
 
-需要建工厂英文官网或外贸独立站，欢迎找我聊。我用 **Next.js / WordPress** 做工厂站，覆盖产品目录、多语言、询盘表单到 Google SEO 与部署。
+上面的资源够你自己搭。不想折腾的话，模酷可以帮你做，价格公开（以[官网价格页](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-website)为准）：
 
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集/案例：https://modalcube.com
+| 服务 | 价格 / 周期 |
+|---|---|
+| 标准外贸站（英文询盘站，源码归你，含第一年 FactoryBase Verified 核验） | 15,000 元含税，交齐资料后约 4 周上线 |
+| 老站技术整改（收录、速度、robots、sitemap 等，不重建） | 3,800 元 |
+| 谷歌 SEO 基础（月报看 Search Console 数据，可随时停） | 2,000 元/月 |
+
+> 先免费用：[查自己网站的谷歌排名](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-website) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-website)
+>
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-gongchang-website) · 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 📲 扫码关注，持续更新工厂出海 / 外贸建站内容 👇
 
